@@ -10,10 +10,7 @@ Wessel Heringa
 
 In this lab, you will learn how to optimize and personalize your native mobile applications using Adobe Target. Before you begin, identify your level and set your expectations. This will help you navigate this lab effectively.  Please be advised that the lab will likely have more content than what you can finish in 90 minutes and that is alright. These levels and lessons are just a guidance. 
 
-This lab is largely based on lab L4206 on the US Summit by 
-* Ram Parthasarathy, Product Manager – Adobe Target
-* Kollin Killian , Sr Business Consultant
-
+This lab is largely based on lab L4206 on the US Summit by Ram Parthasarathy (Product Manager – Adobe Target) and Kollin Killian (Sr Business Consultant)
 
 ### Select your Level
 
