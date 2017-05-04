@@ -4,7 +4,7 @@
 
 
 ### STEP 1:  Download the app
-Open the URL https://github.com/adobe-target/mobile-lab (also bookmarked in the browser) in a new tab. Click on 'Clone or Download' and then on ‘Download ZIP’.
+Open the URL https://github.com/adobe-target/mobile-lab-emea (also bookmarked in the browser) in a new tab. Click on 'Clone or Download' and then on ‘Download ZIP’.
 
 ![mobile-l1-download-app](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l1-download-app.png)
 
