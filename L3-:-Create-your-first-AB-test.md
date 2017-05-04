@@ -59,8 +59,6 @@ After you delete line #28 and #47, your method should look like this
 
 3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. Select the folder "TL19-EMEA-SUMMIT" and select the "TL-19-L3-5OFF" offer.
 
-(image 1)
-
 https://github.com/adobe-target/mobile-lab-emea/blob/master/wiki-images/mobile-l3-emea-select-5off_1.png
 
 ![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-content.png)
