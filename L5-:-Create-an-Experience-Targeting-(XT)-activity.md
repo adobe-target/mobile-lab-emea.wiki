@@ -40,19 +40,19 @@ After you delete line #29 and #53, your method should look like this
 
 ![mobile-l5-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-form.png)
 
-2d. Rename your activity. Prefix your activity with your user number followed by L4206. (Eg: K7-L4206 XT). Select or type your location (eg: k7-mobile-xt) in the box. If your location isn't showing up in the dropdown, that is alright. 
+2d. Rename your activity. Prefix your activity with your user number followed by TL19. (Eg: K7-TL19 XT). Select or type your location (eg: k7-mobile-xt) in the box. If your location isn't showing up in the dropdown, that is alright. 
 
 ![mobile-l5-rename-select-location](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-create-xt.png)
 
 ****
-![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-L4206) to all your activities
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-TL19) to all your activities
 ****
 
 2e. Click on the three small dots and select 'Change Audience'. This will open the Audience library
 
 ![mobile-l5-rename-change-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-change-audience.png)
 
-2f. In the audience library, type 'silver' in the search box. Select the 'L4206 - Silver Member' audience and click 'Save'. 
+2f. In the audience library, type 'silver' in the search box. Select the 'TL-19 - Silver Member' audience and click 'Save'. 
 
 ![mobile-l5-rename-select-audience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-select-audience.png)
 
