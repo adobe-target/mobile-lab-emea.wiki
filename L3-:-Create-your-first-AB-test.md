@@ -61,10 +61,14 @@ After you delete line #28 and #47, your method should look like this
 
 (image 1)
 
-(image 2)
-
+https://github.com/adobe-target/mobile-lab-emea/blob/master/wiki-images/mobile-l3-emea-select-5off_1.png
 
 ![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-content.png)
+
+![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l3-emea-select-5off_1.png)
+
+![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l3-emea-select-5off_2.png)
+
 
 3g. Give a meaningful name for this experience (eg: 5OFF) so that it is easy to review. 
 
