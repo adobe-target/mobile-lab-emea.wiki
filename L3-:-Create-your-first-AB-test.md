@@ -45,7 +45,7 @@ After you delete line #28 and #47, your method should look like this
 
 ![mobile-l3-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-select-form.png)
 
-3d. Rename your activity. Prefix your activity with your user number followed by L4206. (Eg: K7-L4206 AB Test). 
+3d. Rename your activity. Prefix your activity with your user number followed by TL19. (Eg: K7-TL19 AB Test). 
 
 ****
 ![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-L4206) to all your activities
@@ -57,7 +57,12 @@ After you delete line #28 and #47, your method should look like this
 
 ![mobile-l3-type-location](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-type-location.png)
 
-3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. 
+3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. Select the folder "TL19-EMEA-SUMMIT" and select the "TL-19-L3-5OFF" offer.
+
+(image 1)
+
+(image 2)
+
 
 ![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-content.png)
 
