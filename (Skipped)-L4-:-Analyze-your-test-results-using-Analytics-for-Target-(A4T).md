@@ -2,7 +2,7 @@
 |---|---|
 |**Time**|**5 mins**|
 
-NOTE: This section was skipped
+NOTE: This section was skipped due to time constraints
 
 
 Adobe "Analytics for Target" (A4T) is a cross-solution integration that lets you create activities based on Analytics conversion metrics and audience segments. This integration lets you use Analytics reports to examine your results. If you use Analytics as the reporting source for an activity like we did in the previous lesson, all reporting and segmentation for that activity is based on Analytics data collection.
