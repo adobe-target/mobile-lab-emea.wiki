@@ -3,6 +3,7 @@
 ## Instructors
 
 Chris Akhurst
+
 Wessel Heringa
 
 ## Introduction 
