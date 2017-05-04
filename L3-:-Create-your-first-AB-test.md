@@ -48,7 +48,7 @@ After you delete line #28 and #47, your method should look like this
 3d. Rename your activity. Prefix your activity with your user number followed by TL19. (Eg: K7-TL19 AB Test). 
 
 ****
-![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-L4206) to all your activities
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-TL19) to all your activities
 ****
 
 ![mobile-l3-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-rename-activity.png)
@@ -88,7 +88,7 @@ Select Viewed an mbox > conversion > order-complete
 
 ![mobile-a1-review-target-reporting](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a1-review-target-reporting.png)
 
-In this lab exercise, we are using Target as a reporting source. You also have the option to use Analytics as a reporting source and choose one of your analytics metrics as your goal. While we won't be doing that in this lab, we will review the set up process and the results in Analytics in one of the subsequent exercises. 
+In this lab exercise, we are using Target as a reporting source. You also have the option to use Analytics as a reporting source and choose one of your analytics metrics as your goal. We won't be doing that in this lab.
 
 
 3l. Click 'Save' and wait a few seconds for the activity to sync. Once it syncs, click on Activate
