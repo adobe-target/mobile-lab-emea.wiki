@@ -90,7 +90,7 @@ In this lab exercise, we are using Target as a reporting source. You also have t
 
 3b. Target will now randomly assign you into one of the three member experiences. Tada! You've successfully created your experience targeting activity. This demo app randomizes your member level. So you might see a different experience when you come back.
 
-
+Also note that the image can be shown with a small delay. I it does not show right away, try switching between two screens. Of course, in a real app you would have mechanisms build in that prevent flickering from happening, but that is out of scope of this exercise.
 
 
 
