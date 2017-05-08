@@ -70,7 +70,7 @@ After you delete line #29 and #53, your method should look like this
 
 2i. Click on 'Next' and you will be taken to the 'Target' step of the workflow. Your screen should look like this. 
 
-![mobile-l5-target-review](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l5-target-review.png)
+![mobile-l5-target-review](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l5-emea-xt-silver-gold-sapphire.png)
 
 2j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Target' as your reporting source. 
 
@@ -78,7 +78,7 @@ Select Viewed an mbox > conversion > order-complete
 
 ![mobile-a1-review-target-reporting](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a1-review-target-reporting.png)
 
-In this lab exercise, we are using Target as a reporting source. You also have the option to use Analytics as a reporting source and choose one of your analytics metrics as your goal. While we won't be doing that in this lab, we will review the set up process and the results in Analytics in one of the subsequent exercises. 
+In this lab exercise, we are using Target as a reporting source. You also have the option to use Analytics as a reporting source and choose one of your analytics metrics as your goal. We won't be doing that in this lab. 
 
 2k. Click on 'Next', wait a few seconds for the activity to sync. Then click 'Activate'
 
