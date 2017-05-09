@@ -17,6 +17,9 @@ If you are a Game of Thrones fan, set the last name of popular characters from t
 
 If you are a Football fan, set the last name of top players on profile.playerName
 
+![mobile-audience-1](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l6-emea-profilenames.png)
+
+
 This is a randomizer which assigns you into a house on profile.house and profile.playername. You can use this or set your own params as above. 
 
 ### Step 3: Build your audience
