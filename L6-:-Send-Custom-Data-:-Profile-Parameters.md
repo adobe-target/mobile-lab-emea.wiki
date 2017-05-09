@@ -7,6 +7,8 @@ Profile parameters are stored in the visitor profile store and are persistent ac
 - Can be queried using a REST API
 - Can be updated individually or in bulk. 
 
+![mobile-audience-1](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l6-emea-view-screenshot.png)
+
 ### Step 2: Setting profile parameters
 
 Any key that has a prefix profile followed by a period/dot (eg: profile.totalSpend, profile.lastSearchTerm, profile.zipcode)
