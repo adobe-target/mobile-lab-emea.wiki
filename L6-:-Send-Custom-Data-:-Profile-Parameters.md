@@ -11,11 +11,11 @@ Profile parameters are stored in the visitor profile store and are persistent ac
 
 Any key that has a prefix profile followed by a period/dot (eg: profile.totalSpend, profile.lastSearchTerm, profile.zipcode)
 
-In ProfileParamsViewController.h, we are setting profile parameters and we will use that to show different experiences. 
+In ProfileParamsViewController.m, we are setting profile parameters and we will use that to show different experiences. 
 
-If you are a Game of Thrones fan, set the last name of popular characters from the show on profile.gotlastname 
+If you are a Game of Thrones fan, set the last name of popular characters from the show on profile.house 
 
-If you are a NBA fan, set the last name of top players on profile.nbalastname
+If you are a Football fan, set the last name of top players on profile.playerName
 
 This is a randomizer which assigns you into a house on profile.house and profile.playername. You can use this or set your own params as above. 
 
