@@ -13,12 +13,13 @@ Any key that has a prefix profile followed by a period/dot (eg: profile.totalSpe
 
 In ProfileParamsViewController.m, we are setting profile parameters and we will use that to show different experiences. 
 
-- If you are a Game of Thrones fan, set the last name of popular characters from the show on profile.house 
-- If you are a Football fan, set the last name of top players on profile.playerName
+- If you are a Game of Thrones fan, you can use the names of popular characters, set in profile.house
+- If you are a Football fan,  you can use the names of top players in profile.playerName
 
 ![mobile-audience-1](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l6-emea-profilenames.png)
 
-This is a randomizer which assigns you into a house on profile.house and profile.playername. You can use this or set your own params as above. 
+The code randomly assigns one house to profile.house, and one player to profile.playerName. If you want, you can also set your own playername.
+
 
 ### Step 3: Build your audience
 
