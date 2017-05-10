@@ -44,3 +44,14 @@ without any further implementation.
  * In the 'Value' field enter the text 'mobile'.
  * Click the blue 'Add Rule' button.
  * Click the blue 'Save' button at the very bottom of the rule builder to save this rule-based trait.
+
+## Use the Audience created in Audience Manager to Target on your mobile app
+Note that creating segments in Audience Manager takes some time to 'bake'. In other words, it can take up to two hours for the segments to be available in Target. As we have only 45 minutes in this lab, we have pre-created a segment for you that is already working. Have a look at the trait "" and segment "Lifetime Spent over 800" in Audience Manager.
+
+If you go back to Target using the solution switcher, you will see that this segment is also present in the audience list of Target. 
+
+
+
+
+
+
