@@ -41,8 +41,7 @@ A Data source in Audience Manager represents
  * Hover over the 'All Traits' folder and click the '+' sign right next to it.
  * In the 'Add Folder' Dialogue box, enter the name 'Target Mobile Lab' and click the blue 'Save' button.
 
-
-
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-add-trait_folder_1.png)
 
 ## Create a trait to capture any mobile app visitors by doing the following:
 1. Click '+ Add New' in the top left and select 'Rule-Based'.
@@ -55,6 +54,10 @@ A Data source in Audience Manager represents
  * In the 'Value' field enter the text 'mobile'.
  * Click the blue 'Add Rule' button.
  * Click the blue 'Save' button at the very bottom of the rule builder to save this rule-based trait.
+
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-add-trait_menu_1.png)
+
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-add-trait_1.png)
 
 ## Use the Audience created in Audience Manager to Target on your mobile app
 Note that creating segments in Audience Manager takes some time to 'bake'. In other words, it can take up to two hours for the segments to be available in Target. As we have only 45 minutes in this lab, we have pre-created a segment for you that is already working. Have a look at the trait "" and segment "Lifetime Spent over 800" in Audience Manager.
