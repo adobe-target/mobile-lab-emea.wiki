@@ -11,11 +11,13 @@ that the following settings in the JSON config are for AAM.
     },
 
 With server-side forwarding enabled, it is possible to create a couple of traits and segments
-without any further implementation.
+without any further implementation. What this means, is that all data that is sent to Adobe Analytics, is also forwarded to Adobe Audience Manager. So without any additional code changes, we can configure and use a segment in Audience Manager. 
+
+With the core services automatically sharing segments between Audience Manager and Target, we can then set up an Activity that uses a segment created in Audience Manager.
 
 ## Create AAM Data Sources for Mobile Data
 
-A Data source in Audience Manager represents 
+Before we start setting up the Segment (or Audience), we need to create a data source. In Audience Manager, A Data source is a configuration that your segments and traits are linked to. It is also used for other purposes but that is out of the scope of this session.
 
 1. If necessary, log into your Marketing Cloud Org
 1. Use the solution switcher in the top nav to move to Audience Manager.
@@ -34,8 +36,10 @@ A Data source in Audience Manager represents
 ![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-aam-menu_add-ds_2.png)
 
 
+## Create AAM Traits
 
-## Create AAM Traits and Segments
+Signals are the smallest data units in Audience Manager and are expressed as key-value pairs. A Trait is a combination of one or more Signals. For every screen you view in the mobile app, an analytics call is send. This call includes key-value pairs like 'device=mobile'. This signal can be captured in a trait:
+
 1. Click on 'Traits' in the left nav (if necessary, access the AAM interface and click on 'Manage Data' first).
 1. On the Traits screen, create a new folder to house your traits created from Analytics data by doing the following:
  * Hover over the 'All Traits' folder and click the '+' sign right next to it.
@@ -58,6 +62,8 @@ A Data source in Audience Manager represents
 ![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-add-trait_menu_1.png)
 
 ![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-add-trait_1.png)
+
+## Create AAM Segment
 
 ## Use the Audience created in Audience Manager to Target on your mobile app
 Note that creating segments in Audience Manager takes some time to 'bake'. In other words, it can take up to two hours for the segments to be available in Target. As we have only 45 minutes in this lab, we have pre-created a segment for you that is already working. Have a look at the trait "" and segment "Lifetime Spent over 800" in Audience Manager.
