@@ -81,7 +81,7 @@ A segment consists of one more traits. In this example, we create a segment out 
 
 
 ## Use the Audience created in Audience Manager to Target on your mobile app
-Note that creating segments in Audience Manager takes some time to 'bake'. In other words, it can take up to two hours for the segments to be available in Target. As we have only 45 minutes in this lab, we have pre-created a segment for you that is already working. Have a look at the trait "Lifetime Spend" and segment "Lifetime Spent over 800" in Audience Manager.
+Note that creating segments in Audience Manager takes some time to 'bake'. In other words, it can take up to two hours for the segments to be available in Target. As we have only 45 minutes in this lab, we have pre-created a segment for you that is already working. Have a look at the trait "Lifetime Spend Over 800" and segment "Lifetime Spent over 800" in Audience Manager.
 
 If you go back to Target using the solution switcher, you will see that this segment is also present in the audience list of Target. 
 
