@@ -64,6 +64,21 @@ Signals are the smallest data units in Audience Manager and are expressed as key
 ![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-add-trait_1.png)
 
 ## Create AAM Segment
+A segment consists of one more traits. In this example, we create a segment out of the trait we just created.
+
+- Go to 'segments' in the left menu'
+- Create a folder 'Target Mobile Lab' in the same way you created the trait folder in the previous section
+- Click on the 'add new' button and fill in the following fields:
+- Name: Give the segment a unique name
+- Data Source: The Data source you just created
+- Select the folder you created
+- Add the trait you just created
+- Press save
+
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-add-segment_1.png)
+
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-add-segment_1.png)
+
 
 ## Use the Audience created in Audience Manager to Target on your mobile app
 Note that creating segments in Audience Manager takes some time to 'bake'. In other words, it can take up to two hours for the segments to be available in Target. As we have only 45 minutes in this lab, we have pre-created a segment for you that is already working. Have a look at the trait "" and segment "Lifetime Spent over 800" in Audience Manager.
