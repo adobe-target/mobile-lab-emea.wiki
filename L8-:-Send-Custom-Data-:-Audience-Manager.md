@@ -14,10 +14,13 @@ With server-side forwarding enabled, it is possible to create a couple of traits
 without any further implementation.
 
 ## Create AAM Data Sources for Mobile Data
+
+A Data source in Audience Manager represents 
+
 1. If necessary, log into your Marketing Cloud Org
 1. Use the solution switcher in the top nav to move to Audience Manager.
 1. In the AAM interface, click on 'Manage Data' in the left nav.
-![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/aam_data.png)
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-aam-menu_1.png)
 
 1. Create a new data source to house Mobile App Analytics data by doing the following:
  * Click on 'Data Sources' in the left nav.
@@ -26,11 +29,19 @@ without any further implementation.
  * Leave all other settings as default and click the blue 'Save' button at the bottom of the screen.
  * Note the new data source you just created.
 
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-aam-add-ds.png)
+
+![](https://raw.githubusercontent.com/adobe-target/mobile-lab-emea/master/wiki-images/mobile-l8-emea-aam-menu_add-ds_2.png)
+
+
+
 ## Create AAM Traits and Segments
 1. Click on 'Traits' in the left nav (if necessary, access the AAM interface and click on 'Manage Data' first).
 1. On the Traits screen, create a new folder to house your traits created from Analytics data by doing the following:
  * Hover over the 'All Traits' folder and click the '+' sign right next to it.
  * In the 'Add Folder' Dialogue box, enter the name 'Target Mobile Lab' and click the blue 'Save' button.
+
+
 
 
 ## Create a trait to capture any mobile app visitors by doing the following:
