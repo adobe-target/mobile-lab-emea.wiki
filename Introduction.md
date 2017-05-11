@@ -22,8 +22,8 @@ This lab is largely based on lab L4206 on the US Summit by Ram Parthasarathy (Pr
 
 ### Guidance
 
-* If you are in Level 1, you should aim to complete all the basic lessons. 
-* If you are in Level 2, you should aim to complete all the basic and intermediate lessons 
-* If you are in Level 3, you should aim to complete all the basic, intermediate lessons and 1 or more advanced lessons
+* If you are in Level 1, you should aim to complete all the basic lessons by following the instructor step by step
+* If you are in Level 2, you can chose to not follow the instuctor but follow this guide. The lab assistants are here to help you when you get stuck
+
 
  
