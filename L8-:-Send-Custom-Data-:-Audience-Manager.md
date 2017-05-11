@@ -85,7 +85,7 @@ Note that creating segments in Audience Manager takes some time to 'bake'. In ot
 
 If you go back to Target using the solution switcher, you will see that this segment is also present in the audience list of Target. 
 
-
+In this last exercise, go ahead and create a Experience Target Activity, using the "Lifetime Spent over 800" audience in Target, in the "Audience Manager" screen of the app
 
 
 
